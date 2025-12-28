@@ -1,0 +1,15 @@
+body{
+  background-color: lightblue !important;
+}
+h1{
+  color: blueviolet;
+}
+article{
+  border: 1px solid green;
+}
+aside{
+  border: 1px solid red;
+}
+header{
+  padding: 0px 100px;
+}
